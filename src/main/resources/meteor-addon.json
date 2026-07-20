@@ -1,0 +1,7 @@
+{
+    "schemaVersion": 1,
+    "name": "Slot Refiller",
+    "description": "Addon that refills configurable inventory slots with configurable items when they drop below a threshold.",
+    "icon": "icon.png",
+    "authors": [ "peko-25" ]
+}

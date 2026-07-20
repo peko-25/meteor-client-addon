@@ -1,0 +1,19 @@
+{
+    "schemaVersion": 1,
+    "id": "slot-refiller",
+    "version": "${version}",
+    "name": "Slot Refiller",
+    "description": "Refills a configurable inventory slot with a configurable item when it drops below a threshold.",
+    "authors": [ "peko-25" ],
+    "contact": {
+        "sources": "https://github.com/peko-25/meteor-client-addon"
+    },
+    "environment": "client",
+    "entrypoints": {
+        "meteor": [ "com.peko25.meteoraddon.MeteorAddon" ]
+    },
+    "depends": {
+        "fabricloader": "*",
+        "meteor-client": "*"
+    }
+}
